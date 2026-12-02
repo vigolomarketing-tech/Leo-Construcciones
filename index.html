@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Albañilería y refacciones | Leo Construcciones</title>
+<meta name="description" content="Leo Construcciones: albañilería, electricidad, plomería, refacciones y ampliaciones. Obra gruesa y terminaciones. Pedí tu presupuesto por WhatsApp.">
+<meta name="theme-color" content="#050a15">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Leo Construcciones — Tu proyecto, nuestra prioridad">
+<meta property="og:description" content="Obra gruesa, refacciones y ampliaciones. Pedí tu presupuesto por WhatsApp.">
+<meta property="og:image" content="img/og.webp">
+<meta property="og:url" content="">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Leo Construcciones, ir al inicio">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#2f7bff"/><path d="M32 12 52 30h-6v22H18V30h-6z" fill="#fff"/><rect x="28" y="36" width="8" height="16" rx="2" fill="#2f7bff"/></svg>
+      <span>LEO <small>CONSTRUCCIONES</small></span>
+    </a>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#obras">Obras</a>
+      <a href="#proceso">Cómo trabajamos</a>
+      <a href="#contacto">Contacto</a>
+      <a class="btn btn-wa sm js-wa" data-msg="¡Hola! Quiero pedir un presupuesto.">Presupuesto</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false"><i></i><i></i></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="badge"><b></b> Atención las 24 hs</span>
+      <h1>Tu proyecto, <span class="script">nuestra prioridad</span></h1>
+      <p class="lead" data-cfg="negocio.eslogan">Obra gruesa, refacciones y ampliaciones con un solo equipo.</p>
+      <div class="cta">
+        <a class="btn btn-wa js-wa" data-msg="¡Hola! Quiero pedir un presupuesto para mi obra.">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.800 7L4 20l1.500-4.200A8 8 0 1 1 20 11.500z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9.500 9c.300 2.200 2.500 4.400 5 5l1.200-1.300-1.700-1-.8.700c-.7-.3-1.500-1.100-1.800-1.800l.7-.8-1-1.700z" fill="currentColor"/></svg>
+          Pedí tu presupuesto
+        </a>
+        <a class="btn btn-ghost" href="#servicios">Ver servicios</a>
+      </div>
+      <ul class="checks">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Trabajos de calidad</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Cumplimos en tiempo</li>
+      </ul>
+    </div>
+
+    <div class="stage" id="stage">
+      <div class="scene" id="scene" aria-label="Casa en 3D: arrastrá para girarla" role="img">
+        <div class="house raw" id="house"></div>
+      </div>
+      <span class="fl fl1"><i class="ic" data-ico="ladrillos"></i>Albañilería</span>
+      <span class="fl fl2"><i class="ic" data-ico="rayo"></i>Electricidad</span>
+      <span class="fl fl3"><i class="ic" data-ico="gota"></i>Plomería</span>
+      <div class="modes" role="group" aria-label="Etapa de la obra">
+        <button type="button" class="on" data-mode="raw">Obra gruesa</button>
+        <button type="button" data-mode="done">Terminada</button>
+      </div>
+      <p class="hint">Arrastrá para girar</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec light" id="servicios">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow">Qué hacemos</span>
+      <h2>Todo para tu obra, <span class="script">en buenas manos</span></h2>
+      <p>Un solo contacto para albañilería, instalaciones y terminaciones. Menos vueltas, más obra terminada.</p>
+    </div>
+    <div class="cards" id="cards"></div>
+  </div>
+</section>
+
+<section class="sec dark" id="obras">
+  <div class="wrap head rv">
+    <span class="eyebrow">Nuestras obras</span>
+    <h2>Construimos <span class="script">tus ideas</span></h2>
+    <p>Deslizá para ver algunos de nuestros trabajos.</p>
+  </div>
+  <div class="track" id="track" tabindex="0" aria-label="Galería de obras"></div>
+  <div class="wrap ctrl">
+    <div class="bar"><i id="bar"></i></div>
+    <button class="rnd" id="prev" aria-label="Anterior"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+    <button class="rnd" id="next" aria-label="Siguiente"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+  </div>
+</section>
+
+<section class="sec light" id="proceso">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow">Cómo trabajamos</span>
+      <h2>De la idea a la obra, <span class="script">en 3 pasos</span></h2>
+    </div>
+    <ol class="steps" id="steps"></ol>
+    <div class="nums" id="nums"></div>
+  </div>
+</section>
+
+<section class="sec dark" id="contacto">
+  <div class="wrap">
+    <div class="panel rv">
+      <div class="info">
+        <span class="eyebrow">Contacto</span>
+        <h2>Contanos qué <span class="script">necesitás</span></h2>
+        <p>Completá los datos y se abre WhatsApp con tu consulta lista para enviar. Te respondemos a la brevedad.</p>
+        <ul class="list">
+          <li><i class="ic" data-ico="chat"></i><span><b>WhatsApp</b><a class="js-wa" data-cfg="contacto.telefono">+54 9 11 5322-3752</a></span></li>
+          <li><i class="ic" data-ico="reloj"></i><span><b>Horario</b><em data-cfg="contacto.horario">Abierto las 24 horas</em></span></li>
+          <li><i class="ic" data-ico="pin"></i><span><b>Zona de trabajo</b><em data-cfg="negocio.zona">Buenos Aires y alrededores</em></span></li>
+        </ul>
+      </div>
+      <form class="form" id="form" novalidate>
+        <label>Tu nombre<input name="nombre" autocomplete="name" placeholder="Ej: Martín" required></label>
+        <label>Localidad<input name="localidad" autocomplete="address-level2" placeholder="¿Dónde es la obra?" required></label>
+        <label>¿Qué necesitás?<select name="servicio" id="servicio"></select></label>
+        <label>Contanos un poco más<textarea name="detalle" rows="3" placeholder="Medidas, tipo de obra, para cuándo lo necesitás…"></textarea></label>
+        <button class="btn btn-wa" type="submit">Enviar consulta por WhatsApp</button>
+        <small>Si tenés fotos, mandalas por WhatsApp después de este mensaje.</small>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><b data-cfg="negocio.nombre">Leo Construcciones</b> · <span data-cfg="negocio.rubro">Contratista de albañilería</span></p>
+    <p class="soc" id="soc"></p>
+    <p class="by">© <span id="year">2026</span> · Web hecha por <a href="https://vigolowebstudio.com" target="_blank" rel="noopener">Vigolo Web Studio</a></p>
+  </div>
+</footer>
+
+<a class="wa-float js-wa" aria-label="Escribinos por WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.800 7L4 20l1.500-4.200A8 8 0 1 1 20 11.500z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9.500 9c.300 2.200 2.500 4.400 5 5l1.200-1.300-1.700-1-.8.700c-.7-.3-1.500-1.100-1.800-1.800l.7-.8-1-1.700z" fill="currentColor"/></svg>
+</a>
+
+<script src="data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
